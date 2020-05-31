@@ -1,1 +1,1 @@
-Welcome to the sopt-server wiki!
+🖍 합동 세미나 C조🖍
