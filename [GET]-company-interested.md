@@ -1,4 +1,5 @@
-## 메인 뷰 관심 있는 회사
+## 메인 뷰 
+# 관심 있는 회사
 
 
 
@@ -12,7 +13,7 @@
 
 | key  | 설명    | 타입   | 비고     |
 | ---- | ------- | ------ | -------- |
-| uid  | 유저 id | String | NOT-NULL |
+| uid  | uid | String | NOT-NULL |
 
 
 
@@ -20,7 +21,7 @@
 
 | key              | 설명        | 타입   | 비고     |
 | ---------------- | ----------- | ------ | -------- |
-| user_name        | 회사 이름   | String | NOT-NULL |
+| company_name        | 회사 이름   | String | NOT-NULL |
 | company_location | 회사 위치   | String | NOT-NULL |
 | company_img      | 회사 이미지 | String | NOT-NULL |
 | recruit_position | 채용 분야   | String | NOT-NULL |
