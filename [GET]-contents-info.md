@@ -34,16 +34,16 @@
     "message": "콘텐츠 정보 조회 성공",
     "data":[
         {
-            "contents_position": "프론트엔드",
-            "contents_title": "이직할 때 고려할 점",
-            "contents_url": "https://www.wanted.co.kr/wd/34852",
-            "contents_img": "https://images.unsplash.com/photo-1503249023995-51b0f3778ccf?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1000&q=60"
+            "contents_img": "프론트엔드",
+            "contents_position": "이직할 때 고려할 점",
+            "contents_title": "https://www.wanted.co.kr/wd/34852",
+            "contents_url": "https://images.unsplash.com/photo-1503249023995-51b0f3778ccf?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1000&q=60"
         },
         {
-            "contents_position": "iOS 개발자",
-            "contents_title": "가장 중요하게 생각하는 건?",
-            "contents_url": "https://www.wanted.co.kr/wd/34852",
-            "contents_img": "https://images.unsplash.com/photo-1503249023995-51b0f3778ccf?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1000&q=60"
+            "contents_img": "iOS 개발자",
+            "contents_position": "가장 중요하게 생각하는 건?",
+            "contents_title": "https://www.wanted.co.kr/wd/34852",
+            "contents_url": "https://images.unsplash.com/photo-1503249023995-51b0f3778ccf?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1000&q=60"
         }
     ]
 }
