@@ -25,7 +25,7 @@
 ### 유저
 
 🛹 추천 유저 조회
-+ `/user/recomment/:uid`
++ `/user/recommend/:uid`
 
 
 ---
@@ -34,7 +34,7 @@
 ### 추가 콘텐츠
 
 🛴 추가/추천 콘텐츠 정보 조회
-+ `contents/info/:uid` 
++ `/contents/info/:uid` 
 
 
 ## 테이블 정보 
