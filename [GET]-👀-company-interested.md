@@ -38,7 +38,7 @@
     "message": "관심 있는 회사 조회 성공",
     "data":[
         {
-            "company_idx": 0
+            "company_idx": 0,
             "company_name": "카카오",
             "company_location": "판교",
             "company_img": "https://images.unsplash.com/photo-1503249023995-51b0f3778ccf?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1000&q=60",
@@ -46,7 +46,7 @@
             "company_hearts": 0
         },
         {
-            "company_idx": 1
+            "company_idx": 1,
             "company_name": "라인",
             "company_location": "판교",
             "company_img": "https://images.unsplash.com/photo-1503249023995-51b0f3778ccf?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1000&q=60",
