@@ -23,7 +23,7 @@
 | 회사 이름        | String      | NOT-NULL |          |
 | company_industry | 회사 산업군 | String   | NOT-NULL |
 | company_img      | 회사 이미지 | String   | NOT-NULL |
-| company_hearts   | 회사 좋아요 | Int      | NOT-NULL |
+| company_follow   | 회사 팔로우 | Int    | NOT-NULL |
 
 ### < Success >
 
