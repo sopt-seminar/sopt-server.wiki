@@ -37,7 +37,7 @@
             "company_name": "카카오",
             "company_industry": "it, 웹, 통신",
             "company_img": "https://lh3.googleusercontent.com/proxy/mK1BenZulNsiw-uH71WwBQanIFLr26QtAhHwY4NdAn4ifeejWGPF-7cW55i4duIM9gEPs_Q2i4HiK8h4sgtEpOOEIODXUB6sqGdRzK_TUoURZ9V0MSpZz7rCDBhxJiHUcpNv_YW36ZHQmaOEmbR7YpI4pKUSq3LwfNSP0jc8FWN89BOsjD7Tpkq0hwA4QYiCTJMDgWMl4edntYB23CmW_jd2iyEU7V0HPkYq6fmkO5XyCDfugx2hhXLXPNf9Ad-zPh4ksFOKrdD9OS08uTn6Pa02QdDMDHAHEG5UV8URnRwVmj1AS9cqEHsTJ5i9p-ekPUQ9cqk",
-            "company_follow": 2,
+            "company_follow": 0,
             "carousel_view_title": "라이언이 좋다면 우리 회사로 오라"
         },
         {
