@@ -2,7 +2,7 @@
 
 | 메소드 | 경로                     | 설명           |
 | ------ | ------------------------ | -------------- |
-| PUT    | /following/:company_idx/:company_follow | 회사의 팔로잉 유무 정보 업데이트 |
+| PUT    | company/following/:company_idx/:company_follow | 회사의 팔로잉 유무 정보 업데이트 |
 
 ## Request Header
 
